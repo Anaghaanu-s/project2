@@ -1,0 +1,24 @@
+h1{
+    color: blueviolet;
+    background-color: white;
+    font-size: 100px;
+    text-align: center;
+}
+.a{
+    color: aqua;
+}
+.n{
+    color: brown;
+}
+.a{
+    color: darkmagenta;
+}
+.g{
+    color: rgba(255, 0, 170, 0.795);
+}
+.h{
+    color: springgreen;
+}
+.a{
+    color: rgb(35, 12, 238);
+}

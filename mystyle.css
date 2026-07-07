@@ -1,0 +1,14 @@
+body {
+background-color:rgb(191, 65, 223) ;
+font-family: "vardana";
+}
+h1{
+    color:red;
+    background-color:blue;
+    text-align: center;
+}
+p{
+    color:rgb(16, 27, 179);
+    font-size: 25px;
+    text-align: justify;
+}
